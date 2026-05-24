@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#050816;
+    color:white;
+}
+
+.stApp{
+    background:
+    radial-gradient(circle at top left,#8b5cf622,transparent 30%),
+    radial-gradient(circle at bottom right,#06b6d422,transparent 30%),
+    #050816;
+    overflow-x:hidden;
+}
+
+.main-title{
+    font-size:76px;
+    font-weight:700;
+    line-height:1;
+    color:white;
+}
+
+.gradient-text{
+    background:linear-gradient(90deg,#8b5cf6,#06b6d4);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+    color:#cbd5e1;
+    font-size:22px;
+    line-height:1.8;
+    margin-top:20px;
+}
+
+.glass-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(14px);
+    border-radius:30px;
+    padding:35px;
+    transition:0.4s ease;
+    box-shadow:0 0 20px rgba(139,92,246,0.15);
+    color:white;
+}
+
+.glass-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 50px rgba(139,92,246,0.35);
+}
+
+.section-title{
+    font-size:46px;
+    font-weight:700;
+    color:white;
+    margin-bottom:25px;
+}
+
+.skill-badge{
+    display:inline-block;
+    padding:12px 20px;
+    margin:8px;
+    border-radius:50px;
+    background:rgba(139,92,246,0.12);
+    border:1px solid rgba(255,255,255,0.08);
+    color:white;
+    transition:0.3s ease;
+}
+
+.skill-badge:hover{
+    transform:scale(1.08);
+    background:rgba(139,92,246,0.25);
+}
+
+.custom-button{
+    display:inline-block;
+    padding:12px 28px;
+    border-radius:40px;
+    text-decoration:none;
+    background:linear-gradient(90deg,#8b5cf6,#06b6d4);
+    color:white !important;
+    font-weight:600;
+    margin-right:15px;
+    transition:0.4s ease;
+}
+
+.custom-button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 30px rgba(139,92,246,0.5);
+}
+
+.footer{
+    text-align:center;
+    padding:40px;
+    color:#94a3b8;
+    font-size:15px;
+}
+
+hr{
+    border:none;
+    height:1px;
+    background:rgba(255,255,255,0.08);
+    margin:60px 0;
+}
+
+.profile-img img{
+    border-radius:30px;
+    box-shadow:0 0 40px rgba(139,92,246,0.25);
+}
+
+.project-emoji{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.project-title{
+    font-size:32px;
+    font-weight:700;
+    color:white;
+}
+
+.project-desc{
+    color:#cbd5e1;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width:768px){
+
+    .main-title{
+        font-size:42px !important;
+        text-align:center;
+    }
+
+    .subtitle{
+        font-size:16px !important;
+        text-align:center;
+    }
+
+    .section-title{
+        font-size:32px !important;
+        text-align:center;
+    }
+
+    .glass-card{
+        padding:25px !important;
+    }
+
+    .project-title{
+        font-size:24px !important;
+    }
+
+    .project-desc{
+        font-size:15px !important;
+    }
+
+    .custom-button{
+        display:block;
+        margin-bottom:15px;
+        text-align:center;
+    }
+
+    .profile-img img{
+        width:100% !important;
+        margin-top:30px;
+    }
+
+    .skill-badge{
+        font-size:13px;
+        padding:10px 16px;
+    }
+}
